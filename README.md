@@ -1,2 +1,3 @@
-# lite-game-engine-6k7u
-Automated issue comment bot repository
+# Lite Game Engine 6K7U
+
+Automated issue comment bot repository.
